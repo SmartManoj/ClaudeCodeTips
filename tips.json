@@ -230,7 +230,7 @@
     "id": "effort-step-keys",
     "cooldown": 10,
     "contents": [
-      "Press ${D(\"chat:increaseEffort\")??"
+      "Press ${F(\"chat:increaseEffort\")??"
     ]
   },
   {
@@ -249,14 +249,14 @@
     "id": "desktop-third-party",
     "cooldown": 15,
     "contents": [
-      "Run Claude Code in the Claude desktop app with your cloud provider or LLM gateway · ${nT(\"https://clau.de/desktop-3p\",\"clau.de/desktop-3p\",{themeName:e.theme})}"
+      "Run Claude Code in the Claude desktop app with your cloud provider or LLM gateway · ${SE(\"https://clau.de/desktop-3p\",\"clau.de/desktop-3p\",{themeName:e.theme})}"
     ]
   },
   {
     "id": "desktop-api-account",
     "cooldown": 15,
     "contents": [
-      "Run Claude Code in the Claude desktop app with your Claude API account · ${nT(\"https://claude.com/download\",\"claude.com/download\",{themeName:e.theme})}"
+      "Run Claude Code in the Claude desktop app with your Claude API account · ${SE(\"https://claude.com/download\",\"claude.com/download\",{themeName:e.theme})}"
     ]
   },
   {
@@ -282,7 +282,7 @@
     "id": "claude-design-contextual",
     "cooldown": 15,
     "contents": [
-      "Use Claude Design to mock up screens before you build · ${nT(\"https://claude.ai/design?utm_source=claude_code&utm_medium=tip&utm_campaign=tengu_cedar_plume\",\"claude.ai/design\",{themeName:e.theme})}"
+      "Use Claude Design to mock up screens before you build · ${SE(\"https://claude.ai/design?utm_source=claude_code&utm_medium=tip&utm_campaign=tengu_cedar_plume\",\"claude.ai/design\",{themeName:e.theme})}"
     ]
   },
   {
@@ -400,7 +400,7 @@
     "id": "frontend-design-plugin",
     "cooldown": 3,
     "contents": [
-      "Working with HTML/CSS? Install the frontend-design plugin:\n${Ys(\"suggestion\",e.theme)("
+      "Working with HTML/CSS? Install the frontend-design plugin:\n${ri(\"suggestion\",e.theme)("
     ]
   },
   {
@@ -429,7 +429,7 @@
     "id": "loop-command-nudge",
     "cooldown": 3,
     "contents": [
-      "${Ys(\"suggestion\",e.theme)("
+      "${ri(\"suggestion\",e.theme)("
     ]
   },
   {
