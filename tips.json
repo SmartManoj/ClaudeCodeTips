@@ -3,16 +3,14 @@
     "id": "fotw-campaign",
     "cooldown": 1,
     "contents": [
-      "/[…] […]",
-      "/[…]"
+      "Feature of the week: /[…]. Try it for […] in usage credits."
     ]
   },
   {
     "id": "fotw-campaign-upsell",
     "cooldown": 1,
     "contents": [
-      "/[…] […]",
-      "/[…]"
+      "Feature of the week: /[…]."
     ]
   },
   {
@@ -32,7 +30,11 @@
   {
     "id": "plan-mode-for-complex-tasks",
     "cooldown": 5,
-    "contents": []
+    "contents": [
+      "Use plan mode to prepare for a complex request before making changes · /plan to enable",
+      "Use plan mode to prepare for a complex request before making changes · shift+tab to cycle to plan mode",
+      "Use /plan to prepare for a complex request before making changes"
+    ]
   },
   {
     "id": "default-permission-mode-config",
@@ -44,7 +46,9 @@
   {
     "id": "git-worktrees",
     "cooldown": 10,
-    "contents": []
+    "contents": [
+      "Use git worktrees to run multiple Claude sessions in parallel."
+    ]
   },
   {
     "id": "color-when-multi-clauding",
@@ -56,7 +60,9 @@
   {
     "id": "agents-view-multiclauding",
     "cooldown": 1,
-    "contents": []
+    "contents": [
+      "← to see all your sessions, on an empty prompt"
+    ]
   },
   {
     "id": "vscode-gpu-accel-garbled-glyphs",
@@ -76,22 +82,24 @@
     "id": "shift-enter",
     "cooldown": 10,
     "contents": [
-      "Press Option+Enter to send a multi-line message",
-      "Press Shift+Enter to send a multi-line message"
+      "alt+enter to add a line to your message",
+      "shift+enter to add a line to your message"
     ]
   },
   {
     "id": "shift-enter-setup",
     "cooldown": 10,
     "contents": [
-      "Run /terminal-setup to use Option+Enter for new lines",
-      "Run /terminal-setup to use Shift+Enter for new lines"
+      "Run /terminal-setup to use Shift+Enter for new lines",
+      "Run /terminal-setup to use Option+Enter for new lines"
     ]
   },
   {
     "id": "memory-command",
     "cooldown": 15,
-    "contents": []
+    "contents": [
+      "Use /memory to view and manage Claude memory"
+    ]
   },
   {
     "id": "theme-command",
@@ -117,13 +125,16 @@
   {
     "id": "status-line",
     "cooldown": 25,
-    "contents": []
+    "contents": [
+      "Use /statusline to add your own status line below the prompt"
+    ]
   },
   {
     "id": "prompt-queue",
     "cooldown": 5,
     "contents": [
-      "Press Enter to queue messages while Claude works"
+      "Send messages while Claude works to queue them",
+      "enter to queue messages while Claude works"
     ]
   },
   {
@@ -150,12 +161,16 @@
   {
     "id": "install-github-app",
     "cooldown": 10,
-    "contents": []
+    "contents": [
+      "Run /install-github-app to tag @claude in your GitHub issues and PRs"
+    ]
   },
   {
     "id": "install-slack-app",
     "cooldown": 10,
-    "contents": []
+    "contents": [
+      "Run /install-slack-app to use Claude in Slack"
+    ]
   },
   {
     "id": "install-slack-app-mcp",
@@ -167,7 +182,9 @@
   {
     "id": "permissions",
     "cooldown": 10,
-    "contents": []
+    "contents": [
+      "Use /permissions to pre-approve and pre-deny bash, edit, and MCP tools"
+    ]
   },
   {
     "id": "drag-and-drop-images",
@@ -180,20 +197,23 @@
     "id": "paste-images-mac",
     "cooldown": 10,
     "contents": [
-      "Paste images into Claude Code using control+v (not cmd+v!)"
+      "Bind chat:imagePaste in /keybindings to paste images from your clipboard",
+      "ctrl+v to paste images (not cmd+v)"
     ]
   },
   {
     "id": "double-esc",
     "cooldown": 10,
     "contents": [
-      "Double-tap esc to rewind the conversation to a previous point in time"
+      "esc twice to rewind the conversation to an earlier point"
     ]
   },
   {
     "id": "double-esc-code-restore",
     "cooldown": 10,
-    "contents": []
+    "contents": [
+      "esc twice to rewind the code, the conversation or both to an earlier point"
+    ]
   },
   {
     "id": "continue",
@@ -212,31 +232,39 @@
   {
     "id": "custom-commands",
     "cooldown": 15,
-    "contents": []
+    "contents": [
+      "Create skills by adding .md files to .claude/skills/ in your project or ~/.claude/skills/ for skills that work in any project"
+    ]
   },
   {
     "id": "shift-tab",
     "cooldown": 10,
-    "contents": []
+    "contents": [
+      "shift+tab to cycle between manual mode, auto-accept edit mode, and plan mode",
+      "shift+tab to cycle between permission modes"
+    ]
   },
   {
     "id": "image-paste",
     "cooldown": 20,
     "contents": [
-      "Use ctrl+v to paste images from your clipboard"
+      "Bind chat:imagePaste in /keybindings to paste images from your clipboard",
+      "ctrl+v to paste images from your clipboard"
     ]
   },
   {
     "id": "effort-step-keys",
     "cooldown": 10,
     "contents": [
-      "Press ${D(\"chat:increaseEffort\")??"
+      "shift+↑/shift+↓ to raise or lower effort for this session"
     ]
   },
   {
     "id": "agent-flag",
     "cooldown": 15,
-    "contents": []
+    "contents": [
+      "Use --agent <agent_name> to start a session as one of your agents"
+    ]
   },
   {
     "id": "desktop-app",
@@ -249,14 +277,14 @@
     "id": "desktop-third-party",
     "cooldown": 15,
     "contents": [
-      "Run Claude Code in the Claude desktop app with your cloud provider or LLM gateway · ${OE(\"https://clau.de/desktop-3p\",\"clau.de/desktop-3p\",{themeName:e.theme})}"
+      "Run Claude Code in the Claude desktop app with your cloud provider or LLM gateway · clau.de/desktop-3p"
     ]
   },
   {
     "id": "desktop-api-account",
     "cooldown": 15,
     "contents": [
-      "Run Claude Code in the Claude desktop app with your Claude API account · ${OE(\"https://claude.com/download\",\"claude.com/download\",{themeName:e.theme})}"
+      "Run Claude Code in the Claude desktop app with your Claude API account · claude.com/download"
     ]
   },
   {
@@ -269,11 +297,14 @@
   {
     "id": "desktop-contextual",
     "cooldown": 15,
-    "contents": []
+    "contents": [
+      "Claude Code Desktop has live UI preview and inline images · clau.de/desktop",
+      "Preview your UI live in Claude Code Desktop · run /desktop"
+    ]
   },
   {
-    "id": "?",
-    "cooldown": null,
+    "id": "desktop-ios-simulator",
+    "cooldown": 15,
     "contents": [
       "In Claude Code Desktop, Claude tests and fixes your app in an iOS Simulator pane · run /desktop"
     ]
@@ -282,21 +313,14 @@
     "id": "claude-design-contextual",
     "cooldown": 15,
     "contents": [
-      "Use Claude Design to mock up screens before you build · ${OE(\"https://claude.ai/design?utm_source=claude_code&utm_medium=tip&utm_campaign=tengu_cedar_plume\",\"claude.ai/design\",{themeName:e.theme})}"
-    ]
-  },
-  {
-    "id": "claude-design-command",
-    "cooldown": 15,
-    "contents": [
-      "Run /design to mock up a few UI directions before you build"
+      "Use Claude Design to mock up screens before you build · claude.ai/artifacts/design"
     ]
   },
   {
     "id": "artifact-publish-plan",
     "cooldown": 5,
     "contents": [
-      "Ask Claude to publish a plan or design doc as an artifact, a web page you can open in your browser"
+      "Ask Claude to turn a plan or design doc into an artifact, a web page you can open in your browser"
     ]
   },
   {
@@ -315,7 +339,7 @@
   },
   {
     "id": "web-setup-github",
-    "cooldown": null,
+    "cooldown": 10,
     "contents": [
       "Run /web-setup to use cloud sessions with the GitHub account gh is signed in to"
     ]
@@ -330,13 +354,23 @@
   {
     "id": "remote-control-next-surface",
     "cooldown": 15,
-    "contents": []
+    "contents": [
+      "You can also drive this session from the Claude mobile app",
+      "You can also drive this session from claude.ai/code on any browser"
+    ]
   },
   {
     "id": "push-notif",
     "cooldown": 15,
     "contents": [
       "Get notified on your phone when long tasks finish · turn on push notifications in /config"
+    ]
+  },
+  {
+    "id": "voice-call",
+    "cooldown": 10,
+    "contents": [
+      "Talk with Claude out loud · /voice call"
     ]
   },
   {
@@ -355,104 +389,133 @@
   },
   {
     "id": "focus-view",
-    "cooldown": null,
-    "contents": []
+    "cooldown": 15,
+    "contents": [
+      "Just want the answer? Run /focus now to hide the steps along the way"
+    ]
   },
   {
     "id": "explanatory-output-style",
     "cooldown": 15,
-    "contents": []
+    "contents": [
+      "Want Claude to teach as it works? · /config outputStyle=explanatory"
+    ]
   },
   {
     "id": "c4e-desktop",
     "cooldown": 15,
     "contents": [
-      "Run cloud sessions in the Claude desktop app · […]"
+      "Run cloud sessions in the Claude desktop app · available in Claude for Enterprise · Learn more"
     ]
   },
   {
     "id": "c4e-remote-sessions",
     "cooldown": 15,
     "contents": [
-      "Run tasks in the cloud while you keep coding · […]"
+      "Run tasks in the cloud while you keep coding · available in Claude for Enterprise · Learn more"
     ]
   },
   {
     "id": "c4e-ultrareview",
     "cooldown": 15,
     "contents": [
-      "/ultrareview runs a deep, multi-agent review of your changes · […]"
+      "/ultrareview runs a deep, multi-agent review of your changes · available in Claude for Enterprise · Learn more"
     ]
   },
   {
     "id": "ultrareview-awareness",
     "cooldown": 8,
-    "contents": []
+    "contents": [
+      "Run /ultrareview for a cloud-based multi-agent review that finds and verifies bugs in your branch — […] free reviews left",
+      "Run /ultrareview for a cloud-based multi-agent review that finds and verifies bugs in your branch — […] free review left",
+      "Run /ultrareview for a cloud-based multi-agent review that finds and verifies bugs in your branch"
+    ]
+  },
+  {
+    "id": "big-bets",
+    "cooldown": 8,
+    "contents": [
+      "Run /big-bets to find the big jobs that could make or save you the most money"
+    ]
   },
   {
     "id": "opusplan-mode-reminder",
     "cooldown": 2,
     "contents": [
-      "Your default model setting is Opus Plan Mode. Press shift+tab twice to activate Plan Mode and plan with Claude Opus."
+      "Your default model setting is Opus Plan Mode · /plan to plan with Claude Opus",
+      "Your default model setting is Opus Plan Mode · shift+tab to cycle to plan mode and plan with Claude Opus"
     ]
   },
   {
     "id": "frontend-design-plugin",
     "cooldown": 3,
     "contents": [
-      "Working with HTML/CSS? Install the frontend-design plugin:\n${di(\"suggestion\",e.theme)("
+      "Working with HTML/CSS? Install the frontend-design plugin:\n/plugin install frontend-design@claude-plugins-official"
     ]
   },
   {
-    "id": "?",
-    "cooldown": null,
-    "contents": []
+    "id": "claude-security-plugin",
+    "cooldown": 15,
+    "contents": [
+      "Looking to improve the security of your code? Install the Claude Security plugin to run scans on legacy code and recent changes:\n/plugin install claude-security@claude-plugins-official"
+    ]
   },
   {
     "id": "subagent-fanout-nudge",
     "cooldown": 3,
     "contents": [
-      "Say […] to run work in parallel"
+      "Say \"fan out subagents\" to run work in parallel"
     ]
   },
   {
     "id": "workflow-size-prompting",
     "cooldown": 5,
-    "contents": []
+    "contents": [
+      "Size a workflow in your prompt: try \"use a small workflow, 5 agents max\", or set a default with Dynamic workflow size in /config"
+    ]
   },
   {
     "id": "workflow-size-prompting-ambient",
     "cooldown": 12,
-    "contents": []
+    "contents": [
+      "Size a workflow in your prompt: try \"use at most 5 agents\", or set a default with Dynamic workflow size in /config"
+    ]
   },
   {
     "id": "loop-command-nudge",
     "cooldown": 3,
     "contents": [
-      "${di(\"suggestion\",e.theme)("
+      "/loop runs a prompt on repeat, like checking a deploy or a PR"
     ]
   },
   {
     "id": "code-review-low-fast",
     "cooldown": 8,
-    "contents": []
+    "contents": [
+      "For a fast, cheap code review, try /code-review low"
+    ]
   },
   {
     "id": "plugin-disuse-review",
     "cooldown": 30,
-    "contents": []
+    "contents": [
+      "You have […] plugins you haven't used lately. Turn them off in /plugin to save context and start faster.",
+      "You haven't used the […] plugin lately. Turn it off in /plugin to save context and start faster."
+    ]
   },
   {
     "id": "goal-command-nudge",
     "cooldown": 3,
-    "contents": []
+    "contents": [
+      "Set a goal with /goal and Claude keeps working until it's met"
+    ]
   },
   {
     "id": "guest-passes",
     "cooldown": 3,
     "contents": [
-      "Share Claude Code and earn […] in usage credits · /passes",
-      "You have free guest passes to share · /passes"
+      "You have free guest passes to share · /passes",
+      "Share Claude Code and earn […] in usage credits · /passes"
     ]
   },
   {
