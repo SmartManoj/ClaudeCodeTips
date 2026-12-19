@@ -34,11 +34,8 @@ jobs:
           echo "version=$V" >> $GITHUB_OUTPUT
           echo "Claude Code version: $V"
 
-      - name: Extract strings from binary
-        run: strings -n 8 "$HOME/.local/bin/claude" > claude_strings.txt
-
       - name: Extract tips
-        run: python extract_tips.py claude_strings.txt tips.json
+        run: python extract_tips.py "$HOME/.local/bin/claude" tips.json
 
       - name: Render HTML
         run: python generate_html.py "${{ steps.ver.outputs.version }}" tips.json index.html
