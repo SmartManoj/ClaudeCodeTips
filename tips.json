@@ -288,6 +288,13 @@
     ]
   },
   {
+    "id": "desktop-ssh",
+    "cooldown": 15,
+    "contents": [
+      "Work on this server from Claude Desktop, and keep going if the connection drops · /desktop"
+    ]
+  },
+  {
     "id": "desktop-shortcut",
     "cooldown": 15,
     "contents": [
